@@ -1,0 +1,216 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\victo\\Desktop\\ExpenseTrackerApp\\ExpenseTracker\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{760B9B03-7AE0-4A6C-AA6F-ACE5BD9C7081}|ExpenseTracker\\ExpenseTracker.csproj|c:\\users\\victo\\desktop\\expensetrackerapp\\expensetracker\\expensetracker\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760B9B03-7AE0-4A6C-AA6F-ACE5BD9C7081}|ExpenseTracker\\ExpenseTracker.csproj|solutionrelative:expensetracker\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760B9B03-7AE0-4A6C-AA6F-ACE5BD9C7081}|ExpenseTracker\\ExpenseTracker.csproj|c:\\users\\victo\\desktop\\expensetrackerapp\\expensetracker\\expensetracker\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760B9B03-7AE0-4A6C-AA6F-ACE5BD9C7081}|ExpenseTracker\\ExpenseTracker.csproj|solutionrelative:expensetracker\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760B9B03-7AE0-4A6C-AA6F-ACE5BD9C7081}|ExpenseTracker\\ExpenseTracker.csproj|c:\\users\\victo\\desktop\\expensetrackerapp\\expensetracker\\expensetracker\\models\\registeruser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760B9B03-7AE0-4A6C-AA6F-ACE5BD9C7081}|ExpenseTracker\\ExpenseTracker.csproj|solutionrelative:expensetracker\\models\\registeruser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760B9B03-7AE0-4A6C-AA6F-ACE5BD9C7081}|ExpenseTracker\\ExpenseTracker.csproj|c:\\users\\victo\\desktop\\expensetrackerapp\\expensetracker\\expensetracker\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760B9B03-7AE0-4A6C-AA6F-ACE5BD9C7081}|ExpenseTracker\\ExpenseTracker.csproj|solutionrelative:expensetracker\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760B9B03-7AE0-4A6C-AA6F-ACE5BD9C7081}|ExpenseTracker\\ExpenseTracker.csproj|c:\\users\\victo\\desktop\\expensetrackerapp\\expensetracker\\expensetracker\\controllers\\transactioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760B9B03-7AE0-4A6C-AA6F-ACE5BD9C7081}|ExpenseTracker\\ExpenseTracker.csproj|solutionrelative:expensetracker\\controllers\\transactioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760B9B03-7AE0-4A6C-AA6F-ACE5BD9C7081}|ExpenseTracker\\ExpenseTracker.csproj|c:\\users\\victo\\desktop\\expensetrackerapp\\expensetracker\\expensetracker\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760B9B03-7AE0-4A6C-AA6F-ACE5BD9C7081}|ExpenseTracker\\ExpenseTracker.csproj|solutionrelative:expensetracker\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760B9B03-7AE0-4A6C-AA6F-ACE5BD9C7081}|ExpenseTracker\\ExpenseTracker.csproj|c:\\users\\victo\\desktop\\expensetrackerapp\\expensetracker\\expensetracker\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760B9B03-7AE0-4A6C-AA6F-ACE5BD9C7081}|ExpenseTracker\\ExpenseTracker.csproj|solutionrelative:expensetracker\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760B9B03-7AE0-4A6C-AA6F-ACE5BD9C7081}|ExpenseTracker\\ExpenseTracker.csproj|c:\\users\\victo\\desktop\\expensetrackerapp\\expensetracker\\expensetracker\\models\\transactions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760B9B03-7AE0-4A6C-AA6F-ACE5BD9C7081}|ExpenseTracker\\ExpenseTracker.csproj|solutionrelative:expensetracker\\models\\transactions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760B9B03-7AE0-4A6C-AA6F-ACE5BD9C7081}|ExpenseTracker\\ExpenseTracker.csproj|c:\\users\\victo\\desktop\\expensetrackerapp\\expensetracker\\expensetracker\\models\\posttransaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760B9B03-7AE0-4A6C-AA6F-ACE5BD9C7081}|ExpenseTracker\\ExpenseTracker.csproj|solutionrelative:expensetracker\\models\\posttransaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760B9B03-7AE0-4A6C-AA6F-ACE5BD9C7081}|ExpenseTracker\\ExpenseTracker.csproj|c:\\users\\victo\\desktop\\expensetrackerapp\\expensetracker\\expensetracker\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760B9B03-7AE0-4A6C-AA6F-ACE5BD9C7081}|ExpenseTracker\\ExpenseTracker.csproj|solutionrelative:expensetracker\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760B9B03-7AE0-4A6C-AA6F-ACE5BD9C7081}|ExpenseTracker\\ExpenseTracker.csproj|c:\\users\\victo\\desktop\\expensetrackerapp\\expensetracker\\expensetracker\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760B9B03-7AE0-4A6C-AA6F-ACE5BD9C7081}|ExpenseTracker\\ExpenseTracker.csproj|solutionrelative:expensetracker\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760B9B03-7AE0-4A6C-AA6F-ACE5BD9C7081}|ExpenseTracker\\ExpenseTracker.csproj|c:\\users\\victo\\desktop\\expensetrackerapp\\expensetracker\\expensetracker\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{760B9B03-7AE0-4A6C-AA6F-ACE5BD9C7081}|ExpenseTracker\\ExpenseTracker.csproj|solutionrelative:expensetracker\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\victo\\Desktop\\ExpenseTrackerApp\\ExpenseTracker\\ExpenseTracker\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "ExpenseTracker\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\victo\\Desktop\\ExpenseTrackerApp\\ExpenseTracker\\ExpenseTracker\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "ExpenseTracker\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T02:37:04.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PostTransaction.cs",
+              "DocumentMoniker": "C:\\Users\\victo\\Desktop\\ExpenseTrackerApp\\ExpenseTracker\\ExpenseTracker\\Models\\PostTransaction.cs",
+              "RelativeDocumentMoniker": "ExpenseTracker\\Models\\PostTransaction.cs",
+              "ToolTip": "C:\\Users\\victo\\Desktop\\ExpenseTrackerApp\\ExpenseTracker\\ExpenseTracker\\Models\\PostTransaction.cs",
+              "RelativeToolTip": "ExpenseTracker\\Models\\PostTransaction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T23:24:18.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TransactionController.cs",
+              "DocumentMoniker": "C:\\Users\\victo\\Desktop\\ExpenseTrackerApp\\ExpenseTracker\\ExpenseTracker\\Controllers\\TransactionController.cs",
+              "RelativeDocumentMoniker": "ExpenseTracker\\Controllers\\TransactionController.cs",
+              "ToolTip": "C:\\Users\\victo\\Desktop\\ExpenseTrackerApp\\ExpenseTracker\\ExpenseTracker\\Controllers\\TransactionController.cs",
+              "RelativeToolTip": "ExpenseTracker\\Controllers\\TransactionController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T21:17:47.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RegisterUser.cs",
+              "DocumentMoniker": "C:\\Users\\victo\\Desktop\\ExpenseTrackerApp\\ExpenseTracker\\ExpenseTracker\\Models\\RegisterUser.cs",
+              "RelativeDocumentMoniker": "ExpenseTracker\\Models\\RegisterUser.cs",
+              "ToolTip": "C:\\Users\\victo\\Desktop\\ExpenseTrackerApp\\ExpenseTracker\\ExpenseTracker\\Models\\RegisterUser.cs",
+              "RelativeToolTip": "ExpenseTracker\\Models\\RegisterUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T20:31:19.451Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\victo\\Desktop\\ExpenseTrackerApp\\ExpenseTracker\\ExpenseTracker\\Program.cs",
+              "RelativeDocumentMoniker": "ExpenseTracker\\Program.cs",
+              "ToolTip": "C:\\Users\\victo\\Desktop\\ExpenseTrackerApp\\ExpenseTracker\\ExpenseTracker\\Program.cs",
+              "RelativeToolTip": "ExpenseTracker\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T16:33:36.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\victo\\Desktop\\ExpenseTrackerApp\\ExpenseTracker\\ExpenseTracker\\appsettings.json",
+              "RelativeDocumentMoniker": "ExpenseTracker\\appsettings.json",
+              "ToolTip": "C:\\Users\\victo\\Desktop\\ExpenseTrackerApp\\ExpenseTracker\\ExpenseTracker\\appsettings.json",
+              "RelativeToolTip": "ExpenseTracker\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-23T16:24:23.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\victo\\Desktop\\ExpenseTrackerApp\\ExpenseTracker\\ExpenseTracker\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "ExpenseTracker\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\victo\\Desktop\\ExpenseTrackerApp\\ExpenseTracker\\ExpenseTracker\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "ExpenseTracker\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T16:16:05.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\victo\\Desktop\\ExpenseTrackerApp\\ExpenseTracker\\ExpenseTracker\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "ExpenseTracker\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\victo\\Desktop\\ExpenseTrackerApp\\ExpenseTracker\\ExpenseTracker\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "ExpenseTracker\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T16:13:22.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\victo\\Desktop\\ExpenseTrackerApp\\ExpenseTracker\\ExpenseTracker\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "ExpenseTracker\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\victo\\Desktop\\ExpenseTrackerApp\\ExpenseTracker\\ExpenseTracker\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "ExpenseTracker\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T16:03:34.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\victo\\Desktop\\ExpenseTrackerApp\\ExpenseTracker\\ExpenseTracker\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "ExpenseTracker\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\victo\\Desktop\\ExpenseTrackerApp\\ExpenseTracker\\ExpenseTracker\\Models\\Category.cs",
+              "RelativeToolTip": "ExpenseTracker\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T20:48:36.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Transactions.cs",
+              "DocumentMoniker": "C:\\Users\\victo\\Desktop\\ExpenseTrackerApp\\ExpenseTracker\\ExpenseTracker\\Models\\Transactions.cs",
+              "RelativeDocumentMoniker": "ExpenseTracker\\Models\\Transactions.cs",
+              "ToolTip": "C:\\Users\\victo\\Desktop\\ExpenseTrackerApp\\ExpenseTracker\\ExpenseTracker\\Models\\Transactions.cs",
+              "RelativeToolTip": "ExpenseTracker\\Models\\Transactions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T20:46:08.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Users.cs",
+              "DocumentMoniker": "C:\\Users\\victo\\Desktop\\ExpenseTrackerApp\\ExpenseTracker\\ExpenseTracker\\Models\\Users.cs",
+              "RelativeDocumentMoniker": "ExpenseTracker\\Models\\Users.cs",
+              "ToolTip": "C:\\Users\\victo\\Desktop\\ExpenseTrackerApp\\ExpenseTracker\\ExpenseTracker\\Models\\Users.cs",
+              "RelativeToolTip": "ExpenseTracker\\Models\\Users.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T20:44:43.888Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
